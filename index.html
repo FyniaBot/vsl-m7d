@@ -7,184 +7,194 @@
 <meta name="description" content="O método que já levou +2.000 marcas do zero a 7 dígitos por mês.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://scripts.converteai.net">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#0A0A0B;color:#fff;font-family:'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+body{background:#000;color:#fff;font-family:'Inter',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
 
-/* ── NAV ── */
-.nav{position:sticky;top:0;z-index:100;background:rgba(10,10,11,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.07);padding:0 20px}
-.nav-inner{max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:52px;gap:12px}
-.nav-logo{font-size:15px;font-weight:800;color:#fff;letter-spacing:-.3px}
-.nav-logo span{color:#3b82f6}
-.nav-links{display:flex;gap:20px;list-style:none}
-.nav-links a{font-size:13px;color:#94a3b8;text-decoration:none;transition:color .15s}
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(0,0,0,.92);border-bottom:1px solid rgba(255,255,255,.06);padding:0 24px}
+.nav-inner{max-width:880px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:56px}
+.nav-logo{font-size:16px;font-weight:900;color:#fff;letter-spacing:-.5px}
+.nav-logo .m{color:#2990F0}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{font-size:13px;color:#B8B8B8;text-decoration:none;transition:color .15s}
 .nav-links a:hover{color:#fff}
-@media(max-width:520px){.nav-links{display:none}}
-.nav-cta{font-size:13px;font-weight:700;background:#3b82f6;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;white-space:nowrap;display:none}
-#oferta-m7d.visible ~ * .nav-cta, body.oferta-visible .nav-cta{display:block}
+@media(max-width:540px){.nav-links{display:none}}
+.nav-cta{font-size:13px;font-weight:700;background:#2990F0;color:#fff;padding:9px 18px;border-radius:8px;text-decoration:none;white-space:nowrap;display:none;box-shadow:0 0 20px rgba(41,144,240,.35)}
+body.oferta-visible .nav-cta{display:block}
 
-/* ── SOCIAL PROOF BAR ── */
-.spbar{background:linear-gradient(90deg,rgba(59,130,246,.12),rgba(59,130,246,.06),rgba(59,130,246,.12));border-bottom:1px solid rgba(59,130,246,.15);padding:10px 20px;overflow:hidden}
-.spbar-inner{display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap;max-width:860px;margin:0 auto}
-.spbar-item{display:flex;align-items:center;gap:8px;font-size:13px;color:#94a3b8;white-space:nowrap}
+/* SOCIAL PROOF BAR */
+.spbar{background:rgba(41,144,240,.06);border-bottom:1px solid rgba(41,144,240,.15);padding:11px 24px}
+.spbar-inner{max-width:880px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap}
+.spbar-item{display:flex;align-items:center;gap:7px;font-size:13px;color:#B8B8B8;white-space:nowrap}
 .spbar-item strong{color:#fff;font-weight:700}
-.spbar-dot{width:4px;height:4px;border-radius:50%;background:#3b82f6;flex-shrink:0}
-@media(max-width:480px){.spbar-inner{gap:16px}.spbar-item{font-size:12px}}
+.spbar-dot{width:5px;height:5px;border-radius:50%;background:#2990F0;flex-shrink:0}
+@media(max-width:500px){.spbar-inner{gap:14px}.spbar-item{font-size:12px}}
 
-/* ── HERO ── */
-.hero{padding:48px 20px 0;text-align:center;max-width:760px;margin:0 auto}
-.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);color:#60a5fa;font-size:12px;font-weight:700;padding:5px 14px;border-radius:999px;margin-bottom:20px;letter-spacing:.6px;text-transform:uppercase}
-.badge-dot{width:6px;height:6px;border-radius:50%;background:#3b82f6;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
-.hero h1{font-size:clamp(26px,5.5vw,44px);font-weight:900;line-height:1.12;letter-spacing:-.5px;color:#fff;margin-bottom:16px}
-.hero h1 em{font-style:normal;color:#3b82f6}
-.hero p{font-size:clamp(15px,2.5vw,18px);color:#94a3b8;line-height:1.65;max-width:580px;margin:0 auto 32px}
+/* HERO */
+.hero{padding:56px 24px 0;text-align:center;max-width:780px;margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:7px;background:rgba(41,144,240,.1);border:1px solid rgba(41,144,240,.25);color:#2990F0;font-size:11px;font-weight:700;padding:6px 16px;border-radius:999px;margin-bottom:24px;letter-spacing:1px;text-transform:uppercase}
+.badge-dot{width:6px;height:6px;border-radius:50%;background:#2990F0;animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-size:clamp(28px,6vw,52px);font-weight:900;line-height:1.1;letter-spacing:-.8px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#2990F0}
+.hero p{font-size:clamp(15px,2.5vw,17px);color:#B8B8B8;line-height:1.7;max-width:560px;margin:0 auto 36px}
 
-/* ── PLAYER ── */
-.player-wrap{max-width:820px;margin:0 auto;padding:0 16px}
-.player-container{position:relative;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 60px rgba(59,130,246,.12),0 24px 80px rgba(0,0,0,.5)}
+/* PLAYER */
+.player-wrap{max-width:840px;margin:0 auto;padding:0 16px}
+.player-container{width:100%;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.07),0 0 80px rgba(41,144,240,.1),0 32px 80px rgba(0,0,0,.6)}
 vturb-smartplayer{display:block;width:100%}
 
-/* ── HIDDEN SECTION ── */
-#oferta-m7d{display:none;opacity:0;transition:opacity .7s ease;background:#0A0A0B;padding:0}
+/* HIDDEN SECTION */
+#oferta-m7d{display:none;opacity:0;transition:opacity .8s ease;background:#000}
 #oferta-m7d.visible{display:block}
 #oferta-m7d.fadein{opacity:1}
 
-/* ── BRIDGE ── */
-.bridge{background:linear-gradient(180deg,#0A0A0B 0%,rgba(59,130,246,.06) 50%,#0A0A0B 100%);padding:56px 20px 48px;text-align:center}
-.bridge-inner{max-width:640px;margin:0 auto}
-.bridge h2{font-size:clamp(22px,4vw,32px);font-weight:900;line-height:1.2;margin-bottom:16px}
-.bridge h2 em{font-style:normal;color:#3b82f6}
-.bridge p{font-size:16px;color:#94a3b8;line-height:1.65}
-
-/* ── SECTION WRAPPER ── */
-.sec{padding:48px 20px}
+/* SECTION WRAPPER */
+.sec{padding:64px 24px}
 .sec-inner{max-width:780px;margin:0 auto}
-.sec-label{font-size:11px;font-weight:700;color:#3b82f6;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px;text-align:center}
-.sec-title{font-size:clamp(20px,4vw,30px);font-weight:900;line-height:1.2;text-align:center;margin-bottom:8px}
-.sec-sub{font-size:15px;color:#64748b;text-align:center;line-height:1.6;max-width:560px;margin:0 auto 36px}
+.sec-alt{background:#060606}
 
-/* ── DORES ── */
-.dor-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
-@media(max-width:520px){.dor-grid{grid-template-columns:1fr}}
-.dor-item{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-left:3px solid #ef4444;border-radius:10px;padding:14px 16px;font-size:14px;color:#cbd5e1;line-height:1.5;display:flex;align-items:flex-start;gap:10px}
-.dor-item::before{content:"→";color:#ef4444;font-weight:700;flex-shrink:0;margin-top:1px}
-.reframe-box{background:linear-gradient(135deg,rgba(59,130,246,.1),rgba(99,102,241,.08));border:1px solid rgba(59,130,246,.25);border-radius:12px;padding:20px 24px;text-align:center}
+/* SECTION ICON + LABEL */
+.sec-tag{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:20px}
+.sec-icon-wrap{width:48px;height:48px;border-radius:12px;background:rgba(41,144,240,.1);border:1px solid rgba(41,144,240,.2);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.sec-label{font-size:11px;font-weight:700;color:#2990F0;text-transform:uppercase;letter-spacing:1.5px}
+
+/* SECTION HEADING STYLE */
+.sec-h{font-size:clamp(28px,5.5vw,48px);font-weight:900;line-height:1.12;text-align:center;letter-spacing:-.5px;margin-bottom:12px}
+.sec-h .blue{color:#2990F0}
+.sec-sub{font-size:16px;color:#B8B8B8;text-align:center;line-height:1.7;max-width:580px;margin:0 auto 40px}
+
+/* BRIDGE */
+.bridge{padding:72px 24px;text-align:center;background:linear-gradient(180deg,#000 0%,rgba(41,144,240,.04) 50%,#000 100%)}
+.bridge-inner{max-width:640px;margin:0 auto}
+.bridge h2{font-size:clamp(24px,5vw,40px);font-weight:900;line-height:1.15;margin-bottom:16px}
+.bridge h2 .blue{color:#2990F0}
+.bridge p{font-size:16px;color:#B8B8B8;line-height:1.7}
+
+/* DORES */
+.dor-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:32px}
+@media(max-width:540px){.dor-grid{grid-template-columns:1fr}}
+.dor-item{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-left:3px solid #e53e3e;border-radius:12px;padding:16px 18px;font-size:15px;color:#d1d5db;line-height:1.55;display:flex;align-items:flex-start;gap:12px}
+.dor-item::before{content:"→";color:#e53e3e;font-weight:700;flex-shrink:0;margin-top:2px}
+.reframe-box{background:rgba(41,144,240,.07);border:1px solid rgba(41,144,240,.2);border-radius:14px;padding:24px 28px;text-align:center}
 .reframe-box p{font-size:clamp(15px,2.5vw,17px);color:#e2e8f0;line-height:1.65}
-.reframe-box strong{color:#fff;font-size:clamp(16px,2.8vw,19px)}
+.reframe-box strong{color:#fff;font-size:clamp(17px,3vw,20px);display:block;margin-bottom:8px}
 
-/* ── SOCIAL COUNT BAR ── */
-.count-bar{background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.2);border-radius:16px;padding:28px 32px;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;margin:0 0 48px}
-.count-stat{text-align:center}
-.count-num{font-size:clamp(28px,5vw,42px);font-weight:900;color:#3b82f6;line-height:1;display:block}
-.count-label{font-size:12px;color:#64748b;margin-top:4px;display:block}
-.count-divider{width:1px;height:40px;background:rgba(255,255,255,.1)}
-@media(max-width:420px){.count-divider{display:none}.count-bar{gap:20px;padding:20px}}
+/* COUNTER BAR */
+.count-bar{display:flex;align-items:stretch;justify-content:center;gap:0;border:1px solid rgba(41,144,240,.2);border-radius:16px;overflow:hidden;margin-bottom:0}
+.count-stat{flex:1;text-align:center;padding:24px 16px;background:rgba(41,144,240,.05)}
+.count-stat:not(:last-child){border-right:1px solid rgba(41,144,240,.2)}
+.count-num{font-size:clamp(26px,5vw,40px);font-weight:900;color:#2990F0;line-height:1;display:block}
+.count-lbl{font-size:12px;color:#B8B8B8;margin-top:5px;display:block}
+@media(max-width:480px){.count-bar{flex-wrap:wrap}.count-stat{min-width:50%;border-right:none!important}.count-stat:nth-child(odd){border-right:1px solid rgba(41,144,240,.2)!important}}
 
-/* ── PARA QUEM É ── */
-.paraquem-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+/* PARA QUEM E */
+.paraquem-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:520px){.paraquem-grid{grid-template-columns:1fr}}
-.paraquem-item{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:18px;display:flex;align-items:flex-start;gap:12px}
-.paraquem-icon{font-size:22px;flex-shrink:0;margin-top:2px}
-.paraquem-item h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:4px}
-.paraquem-item p{font-size:13px;color:#64748b;line-height:1.5}
+.paraquem-item{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:20px;display:flex;align-items:flex-start;gap:14px;transition:border-color .2s}
+.paraquem-item:hover{border-color:rgba(41,144,240,.3)}
+.pq-icon{font-size:24px;flex-shrink:0;margin-top:2px}
+.paraquem-item h4{font-size:15px;font-weight:700;color:#fff;margin-bottom:5px}
+.paraquem-item p{font-size:13px;color:#B8B8B8;line-height:1.55}
 
-/* ── CASES ── */
+/* CASES */
 .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:580px){.cases-grid{grid-template-columns:1fr}}
-.case-card{background:rgba(255,255,255,.04);border:1px solid rgba(245,158,11,.2);border-radius:14px;padding:22px;position:relative;overflow:hidden}
-.case-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(245,158,11,.05),transparent);pointer-events:none}
-.case-tag{font-size:10px;font-weight:700;color:#f59e0b;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:10px}
-.case-brand{font-size:18px;font-weight:900;color:#fff;margin-bottom:6px}
-.case-desc{font-size:12px;color:#64748b;line-height:1.55;margin-bottom:14px}
-.case-num{font-size:clamp(22px,4vw,30px);font-weight:900;color:#f59e0b;line-height:1}
-.case-num-label{font-size:11px;color:#64748b;margin-top:3px}
-.case-badge{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;background:rgba(16,185,129,.15);color:#10b981;border-radius:4px;padding:3px 8px}
+.case-card{background:rgba(41,144,240,.04);border:1px solid rgba(41,144,240,.2);border-radius:16px;padding:24px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.case-card:hover{border-color:rgba(41,144,240,.4);transform:translateY(-3px)}
+.case-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#2990F0,transparent)}
+.case-tag{font-size:10px;font-weight:700;color:#2990F0;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:10px}
+.case-brand{font-size:20px;font-weight:900;color:#fff;margin-bottom:8px}
+.case-desc{font-size:12px;color:#B8B8B8;line-height:1.55;margin-bottom:16px}
+.case-num{font-size:clamp(24px,4vw,32px);font-weight:900;color:#2990F0;line-height:1}
+.case-num-lbl{font-size:11px;color:#B8B8B8;margin-top:3px}
+.case-badge{display:inline-block;margin-top:14px;font-size:10px;font-weight:700;background:rgba(16,185,129,.15);color:#10b981;border-radius:6px;padding:4px 10px}
 
-/* ── DEPOIMENTOS (screenshots) ── */
+/* DEPOIMENTOS */
 .dep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 @media(max-width:600px){.dep-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:380px){.dep-grid{grid-template-columns:1fr}}
-.dep-thumb{border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.1);cursor:zoom-in;transition:transform .2s,box-shadow .2s,border-color .2s}
-.dep-thumb:hover{transform:scale(1.03);box-shadow:0 12px 32px rgba(0,0,0,.5);border-color:rgba(59,130,246,.4)}
+.dep-thumb{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);cursor:zoom-in;transition:border-color .2s,transform .2s,box-shadow .2s}
+.dep-thumb:hover{border-color:rgba(41,144,240,.5);transform:scale(1.02);box-shadow:0 8px 32px rgba(0,0,0,.5)}
 .dep-thumb img{width:100%;height:auto;display:block}
 
-/* ── VALUE STACK ── */
-.vs-table{width:100%;border-collapse:collapse;margin-bottom:16px}
-.vs-table tr{border-bottom:1px solid rgba(255,255,255,.06)}
-.vs-table tr:last-child{border-bottom:none}
-.vs-table td{padding:13px 0;font-size:14px;vertical-align:middle}
-.vs-table .check{color:#3b82f6;font-weight:700;padding-right:12px;font-size:16px}
-.vs-table .item{color:#e2e8f0;flex:1}
-.vs-table .price{text-align:right;color:#475569;text-decoration:line-through;font-size:13px;white-space:nowrap;padding-left:16px}
-.vs-total{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 16px;margin-bottom:8px}
-.vs-total-label{font-size:14px;font-weight:700;color:#94a3b8}
-.vs-total-val{font-size:14px;color:#475569;text-decoration:line-through}
-.vs-real{background:linear-gradient(135deg,rgba(16,185,129,.1),rgba(16,185,129,.06));border:1px solid rgba(16,185,129,.25);border-radius:10px;padding:14px 16px;text-align:center;font-size:14px;color:#6ee7b7;margin-bottom:40px}
+/* VALUE STACK */
+.vs-wrap{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;margin-bottom:20px}
+.vs-row{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid rgba(255,255,255,.05);gap:12px}
+.vs-row:last-child{border-bottom:none}
+.vs-name{display:flex;align-items:center;gap:10px;font-size:14px;color:#e2e8f0;flex:1}
+.vs-check{color:#2990F0;font-weight:700;font-size:16px;flex-shrink:0}
+.vs-price{font-size:13px;color:#555;text-decoration:line-through;flex-shrink:0;white-space:nowrap}
+.vs-total{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(41,144,240,.08);border:1px solid rgba(41,144,240,.2);border-radius:12px;margin-bottom:10px}
+.vs-total-label{font-size:14px;font-weight:700;color:#B8B8B8}
+.vs-total-val{font-size:14px;color:#555;text-decoration:line-through}
+.vs-real{background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.2);border-radius:12px;padding:14px 20px;text-align:center;font-size:15px;color:#6ee7b7}
 .vs-real strong{color:#fff}
 
-/* ── BIO ANIBAL ── */
-.bio-sec{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:32px;display:flex;align-items:flex-start;gap:28px}
-@media(max-width:520px){.bio-sec{flex-direction:column;align-items:center;text-align:center}}
-.bio-avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid rgba(59,130,246,.4);flex-shrink:0}
-.bio-avatar-placeholder{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#6366f1);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;flex-shrink:0}
-.bio-name{font-size:20px;font-weight:900;color:#fff;margin-bottom:4px}
-.bio-role{font-size:13px;color:#3b82f6;font-weight:600;margin-bottom:12px}
-.bio-text{font-size:14px;color:#94a3b8;line-height:1.65;margin-bottom:16px}
+/* BIO */
+.bio-box{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:32px;display:flex;align-items:flex-start;gap:28px}
+@media(max-width:520px){.bio-box{flex-direction:column;align-items:center;text-align:center}}
+.bio-av{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#2990F0,#1a5fb0);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;flex-shrink:0;border:2px solid rgba(41,144,240,.4)}
+.bio-name{font-size:20px;font-weight:900;margin-bottom:4px}
+.bio-role{font-size:13px;color:#2990F0;font-weight:600;margin-bottom:12px}
+.bio-text{font-size:14px;color:#B8B8B8;line-height:1.7;margin-bottom:16px}
 .bio-stats{display:flex;gap:24px;flex-wrap:wrap}
-.bio-stat-num{font-size:22px;font-weight:900;color:#fff;display:block}
-.bio-stat-label{font-size:11px;color:#64748b}
+.bio-stat-n{font-size:22px;font-weight:900;display:block;color:#fff}
+.bio-stat-l{font-size:11px;color:#B8B8B8}
 
-/* ── GARANTIA ── */
-.garantia-box{background:linear-gradient(135deg,rgba(16,185,129,.08),rgba(16,185,129,.04));border:1px solid rgba(16,185,129,.2);border-radius:14px;padding:24px 28px;display:flex;align-items:flex-start;gap:18px;margin-bottom:36px}
-.garantia-icon{font-size:40px;flex-shrink:0}
-.garantia-title{font-size:16px;font-weight:800;color:#fff;margin-bottom:6px}
-.garantia-text{font-size:14px;color:#6ee7b7;line-height:1.6}
+/* GARANTIA */
+.garantia-outer{display:flex;justify-content:center;margin-bottom:40px}
+.garantia-card{background:linear-gradient(145deg,rgba(20,20,35,.95),rgba(8,8,20,.98));border:1px solid rgba(41,144,240,.2);border-radius:24px;padding:44px 36px;text-align:center;max-width:440px;width:100%;box-shadow:0 0 60px rgba(41,144,240,.08),inset 0 1px 0 rgba(255,255,255,.05)}
+.shield-wrap{display:flex;justify-content:center;margin-bottom:24px}
+.shield-icon{width:84px;height:84px;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:38px;transform:rotate(-8deg);box-shadow:0 8px 32px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08)}
+.garantia-title{font-size:clamp(16px,3vw,20px);font-weight:900;color:#fff;line-height:1.25;margin-bottom:12px;text-transform:uppercase;letter-spacing:.3px}
+.garantia-title strong{color:#2990F0}
+.garantia-text{font-size:14px;color:#B8B8B8;line-height:1.65;margin-bottom:20px}
+.garantia-badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#10b981;border:1px solid rgba(16,185,129,.25);border-radius:999px;padding:6px 14px;background:rgba(16,185,129,.08)}
 
-/* ── PREÇO ── */
-.preco-bloco{text-align:center;margin-bottom:24px}
-.preco-de{font-size:15px;color:#475569;text-decoration:line-through;margin-bottom:4px}
-.preco-parcela{font-size:clamp(40px,8vw,60px);font-weight:900;color:#fff;line-height:1;letter-spacing:-1px}
-.preco-parcela .prefix{font-size:clamp(20px,4vw,30px);font-weight:700;vertical-align:middle;letter-spacing:0}
-.preco-avista{font-size:16px;color:#94a3b8;margin-top:10px}
+/* PREÇO */
+.preco-bloco{text-align:center;margin-bottom:28px}
+.preco-de{font-size:15px;color:#555;text-decoration:line-through;margin-bottom:6px}
+.preco-main{font-size:clamp(44px,9vw,68px);font-weight:900;color:#fff;line-height:1;letter-spacing:-2px}
+.preco-main .prefix{font-size:clamp(22px,4vw,32px);letter-spacing:-.5px;vertical-align:.15em}
+.preco-avista{font-size:16px;color:#B8B8B8;margin-top:10px}
 .preco-avista strong{color:#fff}
 
-/* ── CTA ── */
-.btn-cta{display:block;width:100%;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;font-size:clamp(16px,2.5vw,20px);font-weight:800;padding:20px 28px;border-radius:12px;border:none;cursor:pointer;text-align:center;text-decoration:none;transition:transform .15s,box-shadow .15s;letter-spacing:.2px;position:relative;overflow:hidden}
-.btn-cta::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.1),transparent);pointer-events:none}
-.btn-cta:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(37,99,235,.5)}
-.btn-cta:active{transform:translateY(0)}
-.btn-sub{text-align:center;font-size:12px;color:#475569;margin-top:10px;margin-bottom:36px}
+/* CTA */
+.btn-cta{display:block;width:100%;background:#2990F0;color:#fff;font-size:clamp(16px,2.5vw,20px);font-weight:800;padding:22px 28px;border-radius:14px;border:none;cursor:pointer;text-align:center;text-decoration:none;transition:transform .2s,box-shadow .2s;letter-spacing:.3px;box-shadow:0 0 40px rgba(41,144,240,.45),0 4px 24px rgba(0,0,0,.3)}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 0 60px rgba(41,144,240,.65),0 8px 32px rgba(0,0,0,.4)}
+.btn-sub{text-align:center;font-size:12px;color:#555;margin-top:10px;margin-bottom:36px}
 
-/* ── CLOSING ── */
-.closing-text{text-align:center;font-size:clamp(15px,2.5vw,17px);color:#64748b;line-height:1.7;margin-bottom:24px}
-.closing-text strong{color:#e2e8f0}
+/* CLOSING */
+.closing{text-align:center;font-size:clamp(15px,2.5vw,17px);color:#B8B8B8;line-height:1.7;margin-bottom:24px}
+.closing strong{color:#e2e8f0}
 
-/* ── FAQ ── */
-.faq-wrap{margin-top:0}
+/* FAQ */
 .faq-item{border-bottom:1px solid rgba(255,255,255,.07)}
-.faq-q{width:100%;background:none;border:none;color:#e2e8f0;font-size:15px;font-weight:600;padding:18px 0;cursor:pointer;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Inter',system-ui,sans-serif}
+.faq-q{width:100%;background:none;border:none;color:#e2e8f0;font-size:15px;font-weight:600;padding:20px 0;cursor:pointer;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Inter',system-ui,sans-serif;transition:color .15s}
 .faq-q:hover{color:#fff}
-.faq-icon{flex-shrink:0;font-size:20px;color:#3b82f6;transition:transform .25s;font-weight:400}
+.faq-icon{flex-shrink:0;font-size:22px;color:#2990F0;transition:transform .25s;line-height:1}
 .faq-item.open .faq-icon{transform:rotate(45deg)}
-.faq-a{display:none;font-size:14px;color:#64748b;line-height:1.7;padding-bottom:18px}
+.faq-a{display:none;font-size:14px;color:#B8B8B8;line-height:1.7;padding-bottom:20px}
 .faq-item.open .faq-a{display:block}
 
-/* ── DIVIDER ── */
-.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);margin:0 20px}
+/* DIVIDER */
+.div-line{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);margin:0 24px}
 
-/* ── LIGHTBOX ── */
-.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:9999;align-items:center;justify-content:center;padding:20px}
+/* LIGHTBOX */
+.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:9999;align-items:center;justify-content:center;padding:20px}
 .lb.active{display:flex}
-.lb img{max-width:min(94vw,600px);max-height:92vh;border-radius:12px;object-fit:contain}
-.lb-x{position:absolute;top:16px;right:20px;font-size:36px;color:#fff;cursor:pointer;background:none;border:none;line-height:1;font-family:inherit}
+.lb img{max-width:min(94vw,600px);max-height:92vh;border-radius:14px;object-fit:contain}
+.lb-x{position:absolute;top:16px;right:20px;font-size:36px;color:#fff;cursor:pointer;background:none;border:none;line-height:1;font-family:inherit;opacity:.7;transition:opacity .15s}
+.lb-x:hover{opacity:1}
 
-/* ── FOOTER ── */
-footer{text-align:center;padding:36px 20px;color:#374151;font-size:12px;border-top:1px solid rgba(255,255,255,.05)}
-footer a{color:#4b5563;text-decoration:none}
+/* FOOTER */
+footer{text-align:center;padding:36px 20px;color:#333;font-size:12px;border-top:1px solid rgba(255,255,255,.05)}
+footer a{color:#444;text-decoration:none}
 </style>
 </head>
 <body>
@@ -192,7 +202,7 @@ footer a{color:#4b5563;text-decoration:none}
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
-    <div class="nav-logo">Marca <span>7D</span></div>
+    <div class="nav-logo"><span class="m">M</span>ARCA 7D</div>
     <ul class="nav-links">
       <li><a href="#resultados">Resultados</a></li>
       <li><a href="#conteudo">Conteúdo</a></li>
@@ -205,10 +215,10 @@ footer a{color:#4b5563;text-decoration:none}
 <!-- SOCIAL PROOF BAR -->
 <div class="spbar">
   <div class="spbar-inner">
-    <div class="spbar-item"><span class="spbar-dot"></span><strong>+2.000</strong> alunos ativos</div>
-    <div class="spbar-item"><span class="spbar-dot"></span>Sunkids: <strong>R$90M+</strong> em vendas</div>
-    <div class="spbar-item"><span class="spbar-dot"></span><strong>3 cases</strong> ao vivo dentro do curso</div>
-    <div class="spbar-item"><span class="spbar-dot"></span>Garantia de <strong>7 dias</strong></div>
+    <div class="spbar-item"><span class="spbar-dot"></span><strong>+2.000</strong>&nbsp;alunos ativos</div>
+    <div class="spbar-item"><span class="spbar-dot"></span>Sunkids:&nbsp;<strong>R$90M+</strong>&nbsp;em vendas</div>
+    <div class="spbar-item"><span class="spbar-dot"></span><strong>3 cases</strong>&nbsp;ao vivo dentro do curso</div>
+    <div class="spbar-item"><span class="spbar-dot"></span>Garantia de&nbsp;<strong>7 dias</strong></div>
   </div>
 </div>
 
@@ -216,13 +226,13 @@ footer a{color:#4b5563;text-decoration:none}
 <div class="hero">
   <div class="badge"><span class="badge-dot"></span>Aula gratuita</div>
   <h1>Por que a maioria das lojas vende,<br><em>mas não cresce?</em></h1>
-  <p>Nessa aula eu mostro o erro de fundação que sabota tudo e o método pra corrigir sem precisar começar do zero</p>
+  <p>Nessa aula eu mostro o erro de fundação que sabota tudo e o método pra corrigir sem precisar começar do zero.</p>
 </div>
 
 <!-- PLAYER -->
-<div class="player-wrap">
+<div class="player-wrap" style="padding-top:32px">
   <div class="player-container">
-    <vturb-smartplayer id="ab-69a09a031dd8bb9e2b6ccc44" style="display:block;margin:0 auto;width:100%"></vturb-smartplayer>
+    <vturb-smartplayer id="ab-69a09a031dd8bb9e2b6ccc44" style="display:block;width:100%"></vturb-smartplayer>
     <script type="text/javascript" id="scr_ab-69a09a031dd8bb9e2b6ccc44">
       var s=document.createElement("script");
       s.src="https://scripts.converteai.net/a307af2c-136e-424b-820d-be963003288a/ab-test/69a09a031dd8bb9e2b6ccc44/player.js";
@@ -232,26 +242,30 @@ footer a{color:#4b5563;text-decoration:none}
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════
-     HIDDEN SECTION — revelada no min 29
-════════════════════════════════════════════ -->
+<!-- ══════════════════════════════
+     HIDDEN SECTION — min 29
+══════════════════════════════ -->
 <div id="oferta-m7d">
 
   <!-- BRIDGE -->
   <div class="bridge">
     <div class="bridge-inner">
-      <h2>Você acabou de ver o método.<br><em>Aqui está como aplicar.</em></h2>
+      <h2>Você acabou de ver o método.<br><span class="blue">Aqui está como aplicar.</span></h2>
       <p>Mais de 2.000 alunos já estão usando isso pra construir marcas que escalam de verdade. Agora é a sua vez.</p>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- DORES -->
   <div class="sec" id="resultados">
     <div class="sec-inner">
-      <div class="sec-label">Você se identifica?</div>
-      <h2 class="sec-title">Se você já tentou vender online e percebeu que:</h2>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">⚠️</div>
+        <span class="sec-label">Você se identifica?</span>
+      </div>
+      <h2 class="sec-h">Se você já tentou vender online<br>e percebeu que:</h2>
+      <div style="height:32px"></div>
       <div class="dor-grid">
         <div class="dor-item">Tem produto, mas não consegue gerar vendas consistentes</div>
         <div class="dor-item">Já investiu em tráfego, influenciadores ou agências e não teve retorno</div>
@@ -259,267 +273,226 @@ footer a{color:#4b5563;text-decoration:none}
         <div class="dor-item">Quer criar uma marca do zero, mas não sabe por onde começar</div>
       </div>
       <div class="reframe-box">
-        <p><strong>O problema não é falta de esforço.</strong><br>É falta de método validado e aplicado na prática. A maioria dos cursos ensina teoria. O Marca 7D ensina execução real.</p>
+        <p><strong>O problema não é falta de esforço.</strong>É falta de método validado e aplicado na prática. A maioria dos cursos ensina teoria. O Marca 7D ensina execução real.</p>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- PARA QUEM É -->
-  <div class="sec">
+  <div class="sec sec-alt">
     <div class="sec-inner">
-      <div class="sec-label">Para quem é</div>
-      <h2 class="sec-title">O Marca 7D é pra você se:</h2>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">🎯</div>
+        <span class="sec-label">Para quem é</span>
+      </div>
+      <h2 class="sec-h">O Marca 7D é pra você <span class="blue">se:</span></h2>
       <p class="sec-sub">Não importa onde você está agora. Importa onde você quer chegar.</p>
       <div class="paraquem-grid">
-        <div class="paraquem-item">
-          <span class="paraquem-icon">🏪</span>
-          <div>
-            <h4>Tem uma loja mas não escala</h4>
-            <p>Vende todo mês mas trava no mesmo faturamento sem saber o que muda</p>
-          </div>
-        </div>
-        <div class="paraquem-item">
-          <span class="paraquem-icon">🚀</span>
-          <div>
-            <h4>Quer construir do zero</h4>
-            <p>Ainda não tem produto ou marca e quer começar pelo caminho certo</p>
-          </div>
-        </div>
-        <div class="paraquem-item">
-          <span class="paraquem-icon">💸</span>
-          <div>
-            <h4>Investe em tráfego sem retorno</h4>
-            <p>Gasta em Meta Ads ou Google mas o ROAS nunca compensa de verdade</p>
-          </div>
-        </div>
-        <div class="paraquem-item">
-          <span class="paraquem-icon">🏆</span>
-          <div>
-            <h4>Quer vender sem depender de desconto</h4>
-            <p>Está cansado de competir por preço e quer uma marca com posicionamento</p>
-          </div>
-        </div>
-        <div class="paraquem-item">
-          <span class="paraquem-icon">🔄</span>
-          <div>
-            <h4>Já fez outros cursos sem resultado</h4>
-            <p>Estudou bastante mas nunca teve um método que funcionasse na prática</p>
-          </div>
-        </div>
-        <div class="paraquem-item">
-          <span class="paraquem-icon">📈</span>
-          <div>
-            <h4>Quer chegar ao primeiro 1M</h4>
-            <p>Tem faturamento mas quer estrutura e método para escalar com margem</p>
-          </div>
-        </div>
+        <div class="paraquem-item"><span class="pq-icon">🏪</span><div><h4>Tem uma loja mas não escala</h4><p>Vende todo mês mas trava no mesmo faturamento sem saber o que muda</p></div></div>
+        <div class="paraquem-item"><span class="pq-icon">🚀</span><div><h4>Quer construir do zero</h4><p>Ainda não tem produto ou marca e quer começar pelo caminho certo</p></div></div>
+        <div class="paraquem-item"><span class="pq-icon">💸</span><div><h4>Investe em tráfego sem retorno</h4><p>Gasta em Meta Ads ou Google mas o ROAS nunca compensa de verdade</p></div></div>
+        <div class="paraquem-item"><span class="pq-icon">🏆</span><div><h4>Quer vender sem depender de desconto</h4><p>Está cansado de competir por preço e quer uma marca com posicionamento</p></div></div>
+        <div class="paraquem-item"><span class="pq-icon">🔄</span><div><h4>Já fez outros cursos sem resultado</h4><p>Estudou bastante mas nunca teve um método que funcionasse na prática</p></div></div>
+        <div class="paraquem-item"><span class="pq-icon">📈</span><div><h4>Quer chegar ao primeiro 1M</h4><p>Tem faturamento mas quer estrutura e método para escalar com margem</p></div></div>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
-  <!-- SOCIAL COUNT -->
+  <!-- COUNTER -->
   <div class="sec">
     <div class="sec-inner">
       <div class="count-bar">
-        <div class="count-stat">
-          <span class="count-num">+2.000</span>
-          <span class="count-label">alunos aplicando</span>
-        </div>
-        <div class="count-divider"></div>
-        <div class="count-stat">
-          <span class="count-num">R$90M+</span>
-          <span class="count-label">vendas Sunkids</span>
-        </div>
-        <div class="count-divider"></div>
-        <div class="count-stat">
-          <span class="count-num">3</span>
-          <span class="count-label">cases ao vivo</span>
-        </div>
-        <div class="count-divider"></div>
-        <div class="count-stat">
-          <span class="count-num">7 dias</span>
-          <span class="count-label">de garantia</span>
-        </div>
+        <div class="count-stat"><span class="count-num">+2.000</span><span class="count-lbl">alunos aplicando</span></div>
+        <div class="count-stat"><span class="count-num">R$90M+</span><span class="count-lbl">vendas Sunkids</span></div>
+        <div class="count-stat"><span class="count-num">3</span><span class="count-lbl">cases ao vivo</span></div>
+        <div class="count-stat"><span class="count-num">7 dias</span><span class="count-lbl">de garantia</span></div>
       </div>
     </div>
   </div>
 
+  <div class="div-line"></div>
+
   <!-- CASES -->
-  <div class="sec">
+  <div class="sec sec-alt">
     <div class="sec-inner">
-      <div class="sec-label">Cases reais</div>
-      <h2 class="sec-title">Não ensinamos teoria. Mostramos o que já funcionou.</h2>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">📊</div>
+        <span class="sec-label">Cases reais</span>
+      </div>
+      <h2 class="sec-h">Não ensinamos teoria.<br>Mostramos o que <span class="blue">já funcionou.</span></h2>
       <p class="sec-sub">Cada case foi construído com o método CODE. Dois deles estão sendo documentados dentro do curso em tempo real.</p>
       <div class="cases-grid">
         <div class="case-card">
           <div class="case-tag">Case 01 — Consolidado</div>
           <div class="case-brand">Sunkids</div>
           <div class="case-desc">Maior marca de óculos infantis do Brasil, construída do zero com o método CODE.</div>
-          <div class="case-num">R$ 90M+</div>
-          <div class="case-num-label">em vendas totais</div>
-          <div class="case-num" style="margin-top:10px">2M+</div>
-          <div class="case-num-label">óculos vendidos em 5 anos</div>
+          <div class="case-num">R$ 90M+</div><div class="case-num-lbl">em vendas totais</div>
+          <div class="case-num" style="margin-top:10px">2M+</div><div class="case-num-lbl">óculos em 5 anos</div>
           <div class="case-badge">Liderança de mercado</div>
         </div>
         <div class="case-card">
           <div class="case-tag">Case 02 — Ao vivo agora</div>
           <div class="case-brand">GUM Argentina</div>
-          <div class="case-desc">Primeira creatina em gummy da Argentina, sendo construída com Anibal e Pietro dentro do curso.</div>
-          <div class="case-num">40%</div>
-          <div class="case-num-label">de margem em 30 dias</div>
-          <div class="case-num" style="margin-top:10px">R$ 5.000</div>
-          <div class="case-num-label">orçamento inicial</div>
+          <div class="case-desc">Primeira creatina em gummy da Argentina. Construída com Anibal e Pietro dentro do curso.</div>
+          <div class="case-num">40%</div><div class="case-num-lbl">de margem em 30 dias</div>
+          <div class="case-num" style="margin-top:10px">R$ 5.000</div><div class="case-num-lbl">orçamento inicial</div>
           <div class="case-badge">Você acompanha em tempo real</div>
         </div>
         <div class="case-card">
           <div class="case-tag">Case 03 — Ao vivo agora</div>
           <div class="case-brand">Green is Good</div>
-          <div class="case-desc">Marca criada do zero em outro país, com orçamento reduzido. Cada decisão documentada.</div>
-          <div class="case-num">25%</div>
-          <div class="case-num-label">de margem em 2025</div>
-          <div class="case-num" style="margin-top:10px">Zero</div>
-          <div class="case-num-label">seguidores no início</div>
+          <div class="case-desc">Marca criada do zero em outro país. Cada decisão documentada dentro do curso.</div>
+          <div class="case-num">25%</div><div class="case-num-lbl">de margem em 2025</div>
+          <div class="case-num" style="margin-top:10px">Zero</div><div class="case-num-lbl">seguidores no início</div>
           <div class="case-badge">Método aplicado agora</div>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- DEPOIMENTOS -->
   <div class="sec">
     <div class="sec-inner">
-      <div class="sec-label">Resultados de alunos</div>
-      <h2 class="sec-title">Você vai ser o próximo.</h2>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">⭐</div>
+        <span class="sec-label">Resultados de alunos</span>
+      </div>
+      <h2 class="sec-h">Você vai ser <span class="blue">o próximo.</span></h2>
       <p class="sec-sub">Prints reais. Resultados reais. Enviados pelos próprios alunos no grupo do curso.</p>
       <div class="dep-grid">
         <div class="dep-thumb" onclick="openLB('dep/sabrina-500k.jpg')"><img src="dep/sabrina-500k.jpg" alt="Sabrina M7D R$509k" loading="lazy"></div>
-        <div class="dep-thumb" onclick="openLB('dep/blackfriday-42k.jpg')"><img src="dep/blackfriday-42k.jpg" alt="Aluno Black Friday R$42k" loading="lazy"></div>
+        <div class="dep-thumb" onclick="openLB('dep/blackfriday-42k.jpg')"><img src="dep/blackfriday-42k.jpg" alt="Black Friday R$42k" loading="lazy"></div>
         <div class="dep-thumb" onclick="openLB('dep/bruno-m7d.jpg')"><img src="dep/bruno-m7d.jpg" alt="Bruno M7D" loading="lazy"></div>
         <div class="dep-thumb" onclick="openLB('dep/profetiza-beauty.jpg')"><img src="dep/profetiza-beauty.jpg" alt="Profetiza Beauty" loading="lazy"></div>
-        <div class="dep-thumb" onclick="openLB('dep/mentorada-100k.jpg')"><img src="dep/mentorada-100k.jpg" alt="Mentorada 100k em 30 dias" loading="lazy"></div>
-        <div class="dep-thumb" onclick="openLB('dep/aluno-100k-mes.jpg')"><img src="dep/aluno-100k-mes.jpg" alt="Aluno 100k primeiro mês" loading="lazy"></div>
+        <div class="dep-thumb" onclick="openLB('dep/mentorada-100k.jpg')"><img src="dep/mentorada-100k.jpg" alt="Mentorada 100k" loading="lazy"></div>
+        <div class="dep-thumb" onclick="openLB('dep/aluno-100k-mes.jpg')"><img src="dep/aluno-100k-mes.jpg" alt="Aluno 100k" loading="lazy"></div>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
-  <!-- CONTEUDO / VALUE STACK -->
-  <div class="sec" id="conteudo">
+  <!-- VALUE STACK -->
+  <div class="sec sec-alt" id="conteudo">
     <div class="sec-inner">
-      <div class="sec-label">O que você leva</div>
-      <h2 class="sec-title">Tudo que você precisa para construir<br>uma marca de 7 dígitos</h2>
-      <p class="sec-sub">12 módulos estratégicos + aulas ao vivo + bônus exclusivos. Tudo em um só lugar.</p>
-      <table class="vs-table">
-        <tr><td class="check">✓</td><td class="item">12 módulos completos — do zero à escala</td><td class="price">R$ 997</td></tr>
-        <tr><td class="check">✓</td><td class="item">Método CODE: Conectar, Ofertar, Diferenciar, Escalar</td><td class="price">R$ 497</td></tr>
-        <tr><td class="check">✓</td><td class="item">Módulo de tráfego pago: Meta Ads + Google Ads</td><td class="price">R$ 397</td></tr>
-        <tr><td class="check">✓</td><td class="item">3 cases ao vivo (Sunkids, GUM Argentina, Green is Good)</td><td class="price">R$ 497</td></tr>
-        <tr><td class="check">✓</td><td class="item">Aulas ao vivo mensais de tira-dúvidas com Anibal e Pietro</td><td class="price">R$ 497</td></tr>
-        <tr><td class="check">✓</td><td class="item">Módulo de recuperação de vendas com IA</td><td class="price">R$ 197</td></tr>
-        <tr><td class="check">✓</td><td class="item">Bônus exclusivos de alunos</td><td class="price">R$ 297</td></tr>
-        <tr><td class="check">✓</td><td class="item">Acesso imediato à plataforma</td><td class="price">incluso</td></tr>
-      </table>
-      <div class="vs-total">
-        <span class="vs-total-label">Valor total se vendido separadamente:</span>
-        <span class="vs-total-val">R$ 3.379</span>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">📚</div>
+        <span class="sec-label">O que você leva</span>
       </div>
+      <h2 class="sec-h">Tudo que você precisa para construir<br>uma marca de <span class="blue">7 dígitos</span></h2>
+      <p class="sec-sub">12 módulos estratégicos + aulas ao vivo + bônus exclusivos. Tudo em um só lugar.</p>
+      <div class="vs-wrap">
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">12 módulos completos — do zero à escala</span><span class="vs-price">R$ 997</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Método CODE: Conectar, Ofertar, Diferenciar, Escalar</span><span class="vs-price">R$ 497</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Módulo de tráfego pago: Meta Ads + Google Ads</span><span class="vs-price">R$ 397</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">3 cases ao vivo (Sunkids, GUM Argentina, Green is Good)</span><span class="vs-price">R$ 497</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Aulas ao vivo mensais com Anibal e Pietro</span><span class="vs-price">R$ 497</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Módulo de recuperação de vendas com IA</span><span class="vs-price">R$ 197</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Bônus exclusivos de alunos</span><span class="vs-price">R$ 297</span></div>
+        <div class="vs-row"><span class="vs-check">✓</span><span class="vs-name">Acesso imediato à plataforma</span><span class="vs-price">incluso</span></div>
+      </div>
+      <div class="vs-total"><span class="vs-total-label">Valor total se vendido separadamente:</span><span class="vs-total-val">R$ 3.379</span></div>
       <div class="vs-real">Seu investimento hoje: <strong>apenas R$ 667 à vista</strong> ou <strong>12x de R$ 67,78</strong></div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- BIO ANIBAL -->
   <div class="sec">
     <div class="sec-inner">
-      <div class="sec-label">Quem está por trás</div>
-      <div class="bio-sec">
-        <div class="bio-avatar-placeholder">AR</div>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">👤</div>
+        <span class="sec-label">Quem está por trás</span>
+      </div>
+      <div class="bio-box" style="margin-top:32px">
+        <div class="bio-av">AR</div>
         <div>
           <div class="bio-name">Anibal Riveros</div>
           <div class="bio-role">Fundador da Sunkids · Criador do método CODE</div>
-          <div class="bio-text">Construiu a Sunkids do zero até se tornar a maior marca de óculos infantis do Brasil. Mais de R$90 milhões em vendas, 2 milhões de óculos vendidos. Hoje aplica o mesmo método em novos mercados — ao vivo, dentro do curso, com orçamento reduzido.</div>
+          <div class="bio-text">Construiu a Sunkids do zero até se tornar a maior marca de óculos infantis do Brasil. Mais de R$90 milhões em vendas, 2 milhões de óculos vendidos. Hoje aplica o mesmo método em novos mercados ao vivo, dentro do curso, com orçamento reduzido.</div>
           <div class="bio-stats">
-            <div><span class="bio-stat-num">+2.000</span><span class="bio-stat-label">alunos ativos</span></div>
-            <div><span class="bio-stat-num">R$90M+</span><span class="bio-stat-label">em vendas nas marcas</span></div>
-            <div><span class="bio-stat-num">5 anos</span><span class="bio-stat-label">construindo marcas</span></div>
+            <div><span class="bio-stat-n">+2.000</span><span class="bio-stat-l">alunos ativos</span></div>
+            <div><span class="bio-stat-n">R$90M+</span><span class="bio-stat-l">em vendas nas marcas</span></div>
+            <div><span class="bio-stat-n">5 anos</span><span class="bio-stat-l">construindo marcas</span></div>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- GARANTIA + PREÇO + CTA -->
-  <div class="sec">
+  <div class="sec sec-alt">
     <div class="sec-inner" style="max-width:640px">
 
-      <div class="garantia-box">
-        <div class="garantia-icon">🛡️</div>
-        <div>
-          <div class="garantia-title">7 dias de garantia incondicional</div>
-          <div class="garantia-text">Acesse o conteúdo, aplique o método e se achar que não é pra você, é só pedir o reembolso. 100% do dinheiro de volta, sem burocracia e sem perguntas.</div>
+      <div class="garantia-outer">
+        <div class="garantia-card">
+          <div class="shield-wrap"><div class="shield-icon">🛡️</div></div>
+          <div class="garantia-title"><strong>Você tem 7 dias</strong> de garantia incondicional.</div>
+          <div class="garantia-text">Se dentro desse período você achar que o Marca 7D não é pra você, basta solicitar o reembolso e todo o seu dinheiro será devolvido.</div>
+          <div class="garantia-badge">🛡 Risco zero.</div>
         </div>
       </div>
 
       <div class="preco-bloco">
         <div class="preco-de">De R$ 987,90</div>
-        <div class="preco-parcela"><span class="prefix">12x de R$ </span>67,78</div>
+        <div class="preco-main"><span class="prefix">12x de R$ </span>67,78</div>
         <div class="preco-avista">ou <strong>R$ 667 à vista</strong> com acesso imediato</div>
       </div>
 
       <a href="https://pay.hub.la/bkvQ16BKAvbdiA3KVo11" class="btn-cta" id="btn-comprar">
         QUERO APLICAR O MÉTODO AGORA
       </a>
-      <div class="btn-sub">🔒 Pagamento 100% seguro · Cartão ou Pix · Acesso imediato</div>
+      <div class="btn-sub">🔒 Pagamento seguro · Cartão ou Pix · Acesso imediato</div>
 
-      <div class="closing-text">
+      <div class="closing">
         Enquanto você decide, tem gente sem marca construindo a deles.<br>
         <strong>Você pode começar hoje. E tem 7 dias pra mudar de ideia.</strong>
       </div>
     </div>
   </div>
 
-  <div class="divider"></div>
+  <div class="div-line"></div>
 
   <!-- FAQ -->
   <div class="sec" id="faq">
     <div class="sec-inner" style="max-width:640px">
-      <div class="sec-label">Dúvidas</div>
-      <h2 class="sec-title" style="margin-bottom:28px">Perguntas frequentes</h2>
-      <div class="faq-wrap">
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Esse curso serve pra quem está começando do zero?<span class="faq-icon">+</span></button>
-          <div class="faq-a">Sim. O método começa do absoluto zero e mostra todo o processo de construção de uma marca online, da escolha de produto até a escala com tráfego pago. Vários alunos nunca tinham vendido nada online antes de entrar.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Preciso ter produto pra começar?<span class="faq-icon">+</span></button>
-          <div class="faq-a">Não. Dentro do treinamento você aprende como escolher e validar produtos com potencial real de venda. Um módulo inteiro é dedicado a isso. Você não precisa ter nada antes de entrar.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Já fiz outros cursos e não tive resultado. Por que esse seria diferente?<span class="faq-icon">+</span></button>
-          <div class="faq-a">A maioria dos cursos ensina a montar loja e rodar anúncio. O Marca 7D começa de onde esses cursos param: como construir uma marca com identidade, posicionamento e diferenciação real. Um dos nossos alunos disse ter feito 25 cursos antes. Esse foi o único que funcionou.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">As aulas são gravadas ou ao vivo?<span class="faq-icon">+</span></button>
-          <div class="faq-a">Você terá acesso a aulas gravadas para assistir no seu ritmo, mais encontros ao vivo mensais de tira-dúvidas com o Anibal e o Pietro. As aulas ao vivo ficam gravadas depois também.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Por quanto tempo terei acesso?<span class="faq-icon">+</span></button>
-          <div class="faq-a">O acesso é completo conforme as regras da plataforma. Você tem tempo mais do que suficiente para assistir, rever e aplicar com calma.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Funciona pra qualquer nicho?<span class="faq-icon">+</span></button>
-          <div class="faq-a">Sim. O método CODE funciona pra qualquer nicho de produto físico. Os alunos aplicam em moda, infantil, esporte, beleza, suplementos, calçados e decoração. O que muda é a aplicação. O método é o mesmo.</div>
-        </div>
+      <div class="sec-tag">
+        <div class="sec-icon-wrap">❓</div>
+        <span class="sec-label">Dúvidas</span>
+      </div>
+      <h2 class="sec-h" style="margin-bottom:32px">Perguntas <span class="blue">frequentes</span></h2>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Esse curso serve pra quem está começando do zero?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Sim. O método começa do absoluto zero e mostra todo o processo de construção de uma marca online, da escolha de produto até a escala com tráfego pago. Vários alunos nunca tinham vendido nada online antes de entrar.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Preciso ter produto pra começar?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Não. Dentro do treinamento você aprende como escolher e validar produtos com potencial real de venda. Um módulo inteiro é dedicado a isso. Você não precisa ter nada antes de entrar.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Já fiz outros cursos e não tive resultado. Por que esse seria diferente?<span class="faq-icon">+</span></button>
+        <div class="faq-a">A maioria dos cursos ensina a montar loja e rodar anúncio. O Marca 7D começa de onde esses cursos param: como construir uma marca com identidade, posicionamento e diferenciação real. Um dos nossos alunos disse ter feito 25 cursos antes. Esse foi o único que funcionou.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">As aulas são gravadas ou ao vivo?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Você terá acesso a aulas gravadas para assistir no seu ritmo, mais encontros ao vivo mensais de tira-dúvidas com o Anibal e o Pietro. As aulas ao vivo ficam gravadas depois também.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Por quanto tempo terei acesso?<span class="faq-icon">+</span></button>
+        <div class="faq-a">O acesso é completo conforme as regras da plataforma. Você tem tempo mais do que suficiente para assistir, rever e aplicar com calma.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Funciona pra qualquer nicho?<span class="faq-icon">+</span></button>
+        <div class="faq-a">Sim. O método CODE funciona pra qualquer nicho de produto físico. Os alunos aplicam em moda, infantil, esporte, beleza, suplementos, calçados e decoração. O que muda é a aplicação. O método é o mesmo.</div>
       </div>
     </div>
   </div>
@@ -527,15 +500,9 @@ footer a{color:#4b5563;text-decoration:none}
   <!-- CTA FINAL -->
   <div class="sec" style="padding-top:0">
     <div class="sec-inner" style="max-width:640px;text-align:center">
-      <div style="font-size:clamp(18px,3.5vw,26px);font-weight:900;color:#fff;line-height:1.3;margin-bottom:16px">
-        A decisão é sua.
-      </div>
-      <div style="font-size:15px;color:#64748b;line-height:1.7;margin-bottom:28px">
-        Você pode fechar essa página e continuar do mesmo jeito, tentando descobrir sozinho o que funciona. Ou pode entrar agora pro Marca 7D e ter o mesmo método que já gerou mais de R$90 milhões nas marcas do Anibal, nas suas mãos hoje.
-      </div>
-      <a href="https://pay.hub.la/bkvQ16BKAvbdiA3KVo11" class="btn-cta">
-        QUERO ENTRAR PRO MARCA 7D AGORA
-      </a>
+      <div style="font-size:clamp(20px,4vw,32px);font-weight:900;line-height:1.2;margin-bottom:16px">A decisão é sua.</div>
+      <div style="font-size:16px;color:#B8B8B8;line-height:1.7;margin-bottom:32px">Você pode fechar essa página e continuar do mesmo jeito, tentando descobrir sozinho o que funciona. Ou pode entrar agora pro Marca 7D e ter o mesmo método que já gerou mais de R$90 milhões nas marcas do Anibal, nas suas mãos hoje.</div>
+      <a href="https://pay.hub.la/bkvQ16BKAvbdiA3KVo11" class="btn-cta">QUERO ENTRAR PRO MARCA 7D AGORA</a>
       <div class="btn-sub">🔒 Cartão ou Pix · Acesso imediato · 7 dias de garantia</div>
     </div>
   </div>
@@ -548,51 +515,32 @@ footer a{color:#4b5563;text-decoration:none}
   <img id="lb-img" src="" alt="">
 </div>
 
-<footer>
-  © 2025 Anibal Riveros · <a href="#">Política de Privacidade</a> · <a href="#">Termos de Uso</a>
-</footer>
+<footer>© 2025 Anibal Riveros · <a href="#">Política de Privacidade</a> · <a href="#">Termos de Uso</a></footer>
 
 <script>
 function toggleFaq(btn){btn.closest('.faq-item').classList.toggle('open')}
-
-function openLB(src){
-  document.getElementById('lb-img').src=src;
-  document.getElementById('lb').classList.add('active');
-  document.body.style.overflow='hidden';
-}
-function closeLB(){
-  document.getElementById('lb').classList.remove('active');
-  document.body.style.overflow='';
-}
+function openLB(src){document.getElementById('lb-img').src=src;document.getElementById('lb').classList.add('active');document.body.style.overflow='hidden'}
+function closeLB(){document.getElementById('lb').classList.remove('active');document.body.style.overflow=''}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLB()});
 
-// Revelar hidden section no min 29
 (function(){
   var revealed=false;
   function revelar(){
-    if(revealed)return;
-    revealed=true;
+    if(revealed)return;revealed=true;
     var el=document.getElementById('oferta-m7d');
     if(!el)return;
     document.body.classList.add('oferta-visible');
     el.classList.add('visible');
-    setTimeout(function(){
-      el.classList.add('fadein');
-      el.scrollIntoView({behavior:'smooth',block:'start'});
-    },60);
+    setTimeout(function(){el.classList.add('fadein');el.scrollIntoView({behavior:'smooth',block:'start'})},60);
   }
   window.addEventListener('message',function(e){
-    try{var d=typeof e.data==='string'?JSON.parse(e.data):e.data;
-    var t=d.currentTime||d.time||d.position||0;
-    if(t>=1740)revelar();}catch(err){}
+    try{var d=typeof e.data==='string'?JSON.parse(e.data):e.data;var t=d.currentTime||d.time||d.position||0;if(t>=1740)revelar();}catch(err){}
   });
   var poll=setInterval(function(){
     var v=document.querySelector('vturb-smartplayer video,[id*="vturb"] video,.smartplayer video');
     if(v){clearInterval(poll);v.addEventListener('timeupdate',function(){if(v.currentTime>=1740)revelar();})}
   },1000);
-  document.addEventListener('smartplayer:timeupdate',function(e){
-    if(e.detail&&e.detail.currentTime>=1740)revelar();
-  });
+  document.addEventListener('smartplayer:timeupdate',function(e){if(e.detail&&e.detail.currentTime>=1740)revelar()});
 })();
 </script>
 </body>
